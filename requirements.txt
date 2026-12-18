@@ -1,8 +1,6 @@
 numpy
 pandas
-scipy
-seaborn
+pyarrow
+scikit-learn
+lightgbm
 matplotlib
-jupyterlab
-ipykernel
-python-dotenv

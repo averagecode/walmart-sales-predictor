@@ -1,5 +1,4 @@
-# Environment / secrets
-.env
+# Virtual environments
 .venv/
 venv/
 env/
@@ -12,18 +11,20 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
-# Jupyter
+# Jupyter & notebooks
 .ipynb_checkpoints/
 .jupyter/
+notebooks/
 
-# Data & artifacts (keep folder structure via .gitkeep)
+# Data & generated artifacts (keep folder structure via .gitkeep)
 data/**/*
 !data/**/
 !data/**/.gitkeep
 models/*
 !models/.gitkeep
-reports/figures/*
-!reports/figures/.gitkeep
+reports/**/*
+!reports/**/
+!reports/**/.gitkeep
 
 # OS / editor
 .DS_Store
